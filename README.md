@@ -16,6 +16,12 @@
 
 Accidental credential leaks into source repositories or enterprise RAG vector corpora are among the fastest paths to production compromise. `secret-hygiene-gate` scans your own local directories before commits or dataset indexing, redacting previews in output so secrets are never echoed into CI logs, and exports **SARIF 2.1.0** for GitHub Code Scanning.
 
+## CLI Scanner Preview
+
+<p align="center">
+  <img src="docs/cli-preview.svg" alt="Secret Hygiene Gate CLI Output" width="100%" />
+</p>
+
 ## Quick Start
 
 ```bash
