@@ -8,13 +8,13 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-B66D77?style=flat-square" alt="MIT License" /></a>
 </p>
 
-**Zero-dependency pre-commit and CI secret-leak prevention scanner protecting local Git repositories, `.env` configs, and RAG knowledge bases from accidental credential exposure using vendor rules + Shannon entropy scoring.**
+Stdlib-only pre-commit and CI secret scanner for local Git repositories, `.env` files, and RAG knowledge bases using vendor token patterns and Shannon entropy checks.
 
 ---
 
-## Overview & Motivation
+## Background
 
-Accidental credential leaks into source repositories or enterprise RAG vector corpora are among the fastest paths to production compromise. `secret-hygiene-gate` scans your own local directories before commits or dataset indexing, redacting previews in output so secrets are never echoed into CI logs, and exports **SARIF 2.1.0** for GitHub Code Scanning.
+Hardcoded API keys and database credentials slip into source trees and RAG document dumps easily when teams move fast. `secret-hygiene-gate` scans local directories before commit or dataset indexing, masks previews so leaked values are never printed into CI logs, returns exit code `2` on any match, and exports SARIF 2.1.0 reports for GitHub Code Scanning.
 
 ## CLI Scanner Preview
 
@@ -37,4 +37,4 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-Released under the [MIT License](LICENSE). Maintained by [Amir M. Alimadadi](https://am-alimadadi.com).
+MIT License. See [LICENSE](LICENSE). Maintained by [Amir M. Alimadadi](https://am-alimadadi.com).
